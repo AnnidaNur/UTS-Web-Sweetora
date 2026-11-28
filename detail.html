@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Detail | Sweetora Bakery</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet"></head><body>
+<nav class="navbar navbar-expand-md sticky-top"><div class="container">
+<a class="navbar-brand" href="index.html">Sweetora <span>Bakery</span></a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#m"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="m"><ul class="navbar-nav ms-auto align-items-md-center gap-md-2">
+<li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+<li class="nav-item"><a class="nav-link" href="index.html#informasi">Informasi</a></li>
+<li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+<li class="nav-item"><a class="btn btn-amber btn-sm" href="register.html">Daftar</a></li></ul></div></div></nav>
+<header class="detail-head"><div class="container"><span class="badge-cat" id="kat"></span><h1 id="judul" class="mt-2"></h1></div></header>
+<div class="container pb-5"><div class="detail-body">
+<p id="isi" class="fs-5"></p><ul id="poin" class="mt-3"></ul>
+<a href="index.html#informasi" class="btn btn-amber mt-3">Kembali ke beranda</a></div></div>
+<script src="js/data.js"></script>
+<script>
+var id = parseInt(new URLSearchParams(window.location.search).get("id"));
+var item = null;
+for (var i = 0; i < dataInfo.length; i++){ if (dataInfo[i].id === id){ item = dataInfo[i]; } }
+if (item === null){
+  document.getElementById("judul").textContent = "Informasi tidak ditemukan";
+  document.getElementById("isi").textContent = "Silakan pilih informasi dari halaman utama.";
+} else {
+  document.getElementById("kat").textContent = item.kategori;
+  document.getElementById("judul").textContent = item.judul;
+  document.getElementById("isi").textContent = item.isi;
+  var li = "";
+  for (var j = 0; j < item.poin.length; j++){ li += "<li>" + item.poin[j] + "</li>"; }
+  document.getElementById("poin").innerHTML = li;
+}
+</script>
+<footer><div class="container">@Copyright by 24552011351_ANNIDA NUR ZAHRA_TIF RP 24 CNS E</div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body></html>
