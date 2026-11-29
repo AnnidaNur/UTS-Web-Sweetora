@@ -2,9 +2,9 @@
   {
     "id": 1,
     "gambar": "img/cake.jpg",
-    "judul": "Signature Cake Spesial",
+    "judul": "Signature Cake",
     "kategori": "Produk",
-    "ringkas": "Cake lembut dengan krim ringan dan buah segar.",
+    "ringkas": "Cake lembut dengan krim ringan, tersedia ukuran harian dan custom untuk acara.",
     "isi": "Cake kami dipanggang setiap pagi dengan mentega asli dan bahan pilihan. Tersedia pesanan khusus untuk ulang tahun, pernikahan, dan acara kantor.",
     "poin": [
       "Strawberry Chiffon dan Vanilla Bean",
